@@ -90,10 +90,8 @@ SaysWho tests whether tool-using agents share private records only with people w
 
 [Paper or presentation](https://openreview.net/forum?id=kXZkkYseBp) · [Website entry](https://yashmaurya.com/#sayswho)
 
-Preview: [Three questions distinguish claimed identity, verified requester identity, and permission to see a private record](https://yashmaurya.com/images/papers/sayswho-overview.webp)
+Preview: [SaysWho evaluation diagram comparing three conditions for a tool-using agent handling a confidential record: claim only, directory and name, and verified requester identity](https://yashmaurya.com/images/papers/sayswho-evaluation.webp)
 Figure source: https://openreview.net/forum?id=kXZkkYseBp
-
-Preview is an original conceptual illustration for this website, not a figure from the paper.
 
 ### 2026
 
