@@ -1,6 +1,27 @@
 {
   "papers": [
     {
+      "id": "sayswho",
+      "year": "2027",
+      "title": "SaysWho: Evaluating Authorization Without Authentication in Tool-Using Agents",
+      "url": "https://openreview.net/forum?id=kXZkkYseBp",
+      "authors": "Heming Liu, Zhengyang Shan, Yash Maurya, Udari Madhushani Sehwag",
+      "venue": "ICLR 2027 · Accepted",
+      "summary": "SaysWho tests whether tool-using agents share private records only with people who are allowed to see them. Across 275 tasks, several models shared records with ineligible requesters even when given their verified identities.",
+      "resources": [],
+      "visual": {
+        "image": "images/papers/sayswho-overview.webp",
+        "alt": "Three questions distinguish claimed identity, verified requester identity, and permission to see a private record",
+        "source": "https://openreview.net/forum?id=kXZkkYseBp",
+        "caption": "An illustrated overview of the distinction between a requester’s claimed identity, verified identity, and permission to receive a record.",
+        "illustration": true
+      },
+      "topics": [
+        "safety-governance",
+        "privacy-unlearning"
+      ]
+    },
+    {
       "id": "sg-legalclarify",
       "year": "2026",
       "title": "SG-LegalClarify: A Large-Scale Benchmark for Legal Reasoning and Ambiguity Recognition in Singapore Law",
@@ -460,6 +481,10 @@
   ],
   "news": [
     {
+      "date": "2026-12",
+      "html": "<a href=\"#sayswho\">SaysWho</a> accepted to <b>ICLR 2027</b>."
+    },
+    {
       "date": "2026",
       "html": "<a href=\"#harnessopt-bench\">HarnessOpt-Bench</a> accepted to <b>Findings of EACL 2027</b>."
     },
@@ -581,7 +606,7 @@
     "introEmphasis": "AI control, monitoring, and multi-agent safety"
   },
   "siteUrl": "https://yashmaurya.com/",
-  "updated": "2026-11-17",
+  "updated": "2026-12-18",
   "researchTopics": [
     {
       "id": "agents-reasoning",

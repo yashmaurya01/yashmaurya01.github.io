@@ -1,7 +1,7 @@
 # Yash Maurya
 
 Website: https://yashmaurya.com/
-Last content update: 2026-11-17
+Last content update: 2026-12-18
 
 Research Engineer at [Scale AI](https://scale.com) · AI safety & evaluation
 
@@ -27,6 +27,8 @@ Previously, I worked on AI governance and evaluation at BNY, federated learning 
 - [LinkedIn](https://www.linkedin.com/in/yashmaurya/)
 - [CV](https://yashmaurya.com/cv.pdf)
 ## News
+
+- **2026-12**: [SaysWho](https://yashmaurya.com/#sayswho) accepted to **ICLR 2027**.
 
 - **2026**: [HarnessOpt-Bench](https://yashmaurya.com/#harnessopt-bench) accepted to **Findings of EACL 2027**.
 
@@ -73,6 +75,25 @@ Previously, I worked on AI governance and evaluation at BNY, federated learning 
 ## Research
 
 \* indicates equal contribution. Years follow the website’s existing grouping and can differ from the final publication year shown in the venue.
+
+### 2027
+
+#### SaysWho: Evaluating Authorization Without Authentication in Tool-Using Agents
+
+Authors: Heming Liu, Zhengyang Shan, Yash Maurya, Udari Madhushani Sehwag
+
+Venue: ICLR 2027 · Accepted
+
+Topics: Safety & governance, ML privacy
+
+SaysWho tests whether tool-using agents share private records only with people who are allowed to see them. Across 275 tasks, several models shared records with ineligible requesters even when given their verified identities.
+
+[Paper or presentation](https://openreview.net/forum?id=kXZkkYseBp) · [Website entry](https://yashmaurya.com/#sayswho)
+
+Preview: [Three questions distinguish claimed identity, verified requester identity, and permission to see a private record](https://yashmaurya.com/images/papers/sayswho-overview.webp)
+Figure source: https://openreview.net/forum?id=kXZkkYseBp
+
+Preview is an original conceptual illustration for this website, not a figure from the paper.
 
 ### 2026
 
